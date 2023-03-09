@@ -8,7 +8,7 @@ This function starts speed test:
 
 This function starts speed test with custom server:
 
-`void startSpeedTestWithCustomServer(String domain, String ip)`
+`void startSpeedTestWithCustomServer(String domain)`
 
 ## SpeedTest result
 
