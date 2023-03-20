@@ -1,4 +1,4 @@
-## # App consent changes
+## App consent changes
 
 Before SDK can collect the information we need user consent to share the location. Here is the recommended text:
 
