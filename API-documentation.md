@@ -10,7 +10,7 @@ This function starts speed test with custom server:
 
 `void startSpeedTestWithCustomServer(String domain, String downloadFolderPath, String uploadFolderPath, String city, String country, String countryCode, int id)`
 
-This function stop speed test:
+This function stops speed test:
 
 `void stopTest()`
 
