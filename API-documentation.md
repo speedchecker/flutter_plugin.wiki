@@ -10,9 +10,13 @@ This function starts speed test with custom server:
 
 `void startSpeedTestWithCustomServer(String domain, String downloadFolderPath, String uploadFolderPath, String city, String country, String countryCode, int id)`
 
+## SpeedTest stop
+
 This function stops speed test:
 
 `void stopTest()`
+
+## User IP and ISP
 
 This method will return user IP address and Internet Service Provider (ISP) name.  It will be returned as a Map<String, String> object after test is completed. Please, note that after stopping the test before completion, it will not return IP and ISP values.
 
