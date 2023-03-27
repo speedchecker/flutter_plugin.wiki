@@ -24,7 +24,7 @@ This method will return user IP address and Internet Service Provider (ISP) name
 
 ## SpeedTest result
 
-### Plugin supports the following speed test result parameters:
+Plugin supports the following speed test result parameters:
 
 This value returns speed test current status:
 
