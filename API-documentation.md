@@ -16,12 +16,6 @@ This function stops speed test:
 
 `void stopTest()`
 
-## User IP and ISP
-
-This method will return user IP address and Internet Service Provider (ISP) name.  It will be returned as a Map<String, String> object after test is completed. Please, note that after stopping the test before completion, it will not return IP and ISP values.
-
-`Future<Map<String, String>> getIpInfo()`
-
 ## SpeedTest result
 
 Plugin supports the following speed test result parameters:
@@ -77,6 +71,14 @@ This value returns the amount of transferred download data in Megabytes:
 This value returns the amount of transferred upload data in Megabytes:
 
 `double uploadTransferredMb`
+
+This value returns user IP address.
+
+`String ip`
+
+This value returns user Internet Service Provider (ISP) name.
+
+`String isp`
 
 This value returns speed test error message:
 
