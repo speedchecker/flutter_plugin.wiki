@@ -2,7 +2,7 @@
 
 ## Setting Licence key (for paid users)
 
-'void setLicenseKey(String license)'
+`void setLicenseKey(String license)`
 
 ## SpeedTest start
 
