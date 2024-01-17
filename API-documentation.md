@@ -1,5 +1,9 @@
 # Supported test types and result parameters.
 
+## Setting Licence key (for paid users)
+
+'void setLicenseKey(String license)'
+
 ## SpeedTest start
 
 This function starts speed test:
