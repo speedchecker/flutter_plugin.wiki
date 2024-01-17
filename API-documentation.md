@@ -1,6 +1,6 @@
 # Supported test types and result parameters.
 
-## Setting Licence key (for paid users)
+## Set Licence key (for paid users)
 
 `void setLicenseKey(String license)`
 
