@@ -3,6 +3,7 @@
 ## Setting Licence key (for paid users)
 
 `void setLicenseKey(String license)`
+
 This method should be called before starting the test
 
 ## SpeedTest start
