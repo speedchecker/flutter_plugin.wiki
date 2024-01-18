@@ -2,7 +2,13 @@
 
 ## Set Licence key (for paid users)
 
-`void setLicenseKey(String license)`
+for Android
+
+`void setAndroidLicenseKey(String license)`
+
+for iOS
+
+`void setIosLicenseKey(String license)`
 
 This method should be called before starting the test
 
