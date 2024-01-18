@@ -1,6 +1,6 @@
 # Supported test types and result parameters.
 
-## Set Licence key (for paid users)
+## Set License key (for paid users)
 
 for Android
 
