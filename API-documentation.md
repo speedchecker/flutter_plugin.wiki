@@ -20,13 +20,69 @@ This function starts speed test:
 
 This function starts speed test with custom server:
 
-`void startSpeedTestWithCustomServer(String domain, String downloadFolderPath, String uploadFolderPath, String city, String country, String countryCode, int id)`
+`void startSpeedTestWithServer(SpeedTestServer server)`
+
+This function starts speed test with SpeedTestOptions:
+
+`void startSpeedTestWithOptions(SpeedTestOptions options)`
+
+This function starts speed test with SpeedTestOptions and custom server:
+
+`void startSpeedTestWithOptionsAndServer(SpeedTestOptions options, SpeedTestServer server)`
 
 ## SpeedTest stop
 
 This function stops speed test:
 
 `void stopTest()`
+
+## SpeedTestServer
+Speed test custom server.
+
+`String domain`
+
+`String downloadFolderPath`
+
+`String uploadFolderPath`
+
+`String city`
+
+`String country`
+
+`String countryCode`
+
+`int id`
+
+## SpeedTestOptions
+Speed test customization options.
+
+Download speed test duration in milliseconds:
+
+`int? downloadTimeMs`
+
+Upload speed test duration in milliseconds:
+
+`int? uploadTimeMs`
+
+Download threads count:
+
+`int? downloadThreadsCount`
+
+ Upload threads count:
+
+`int? uploadThreadsCount`
+
+Max number of additional threads:
+
+`int? additionalThreadsCount`
+
+Connection timeout time in milliseconds:
+
+`int? connectionTimeoutMs`
+
+Enable/disable sending speed test results to SpeedChecker servers:
+
+`bool? sendResultsToSpeedChecker`
 
 ## SpeedTest result
 
